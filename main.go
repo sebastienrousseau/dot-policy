@@ -38,7 +38,7 @@ import (
 )
 
 // version is set by the build to the framework version
-// (.chezmoitemplates/go-build-command); unset, it is "dev".
+// (scripts/build.sh); unset, it is "dev".
 var version = "dev"
 
 // usage is what --help prints.
