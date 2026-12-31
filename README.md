@@ -6,7 +6,7 @@ runs it with the tool call on stdin; it decides the call by the active mode's
 rules in `~/.config/dotfiles/ai-policy.toml` and prints a denial in the form
 that agent reads. On a prompt (`UserPromptSubmit`, `BeforeAgent`) the same
 hook runs it again, and the policy's `[budget]` decides: it asks
-`dot-ai-tui cost --spend` what was spent, and warns at 80% or blocks at 100%. Policy format: [docs/AI.md](https://github.com/sebastienrousseau/dotfiles/blob/main/docs/AI.md#enforced-policy).
+`dot-ai cost --spend` what was spent, and warns at 80% or blocks at 100%. Policy format: [docs/AI.md](https://github.com/sebastienrousseau/dotfiles/blob/main/docs/AI.md#enforced-policy).
 
 ## Install
 
