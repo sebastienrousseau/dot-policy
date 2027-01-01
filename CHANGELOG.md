@@ -3,7 +3,7 @@
 The dot family releases together, and every member has the same version.
 A version without a change in this program says so.
 
-## [Unreleased]
+## [0.2.584]
 
 - A budget finds the `dot-ai` of a package in `/usr/local/bin` or `/usr/bin`. It looked in `~/.local/bin` only, and blocked every prompt elsewhere.
 

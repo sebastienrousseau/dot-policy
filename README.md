@@ -13,7 +13,7 @@ hook runs it again, and the policy's `[budget]` decides: it asks
 With [dotfiles](https://github.com/sebastienrousseau/dotfiles) it is there already: `dot` installs the version it was tested with, after checking its signature. By itself, on macOS, Linux or Windows:
 
 ```sh
-version=0.2.583 system=linux-amd64 # or linux-arm64, darwin-amd64, darwin-arm64, windows-amd64, windows-arm64
+version=0.2.584 system=linux-amd64 # or linux-arm64, darwin-amd64, darwin-arm64, windows-amd64, windows-arm64
 gh release download "v$version" --repo sebastienrousseau/dot-policy \
   --pattern "dot-policy-$version-$system.tar.gz" --pattern 'SHA256SUMS*'
 ```
